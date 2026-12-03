@@ -27,7 +27,7 @@ g++ -std=c++17 -Wall main.cpp token.cpp lexer.cpp parser.cpp expr.cpp stmt.cpp v
 ./OpenLab
 ```
 
-On Windows, change the output to `OpenLab.exe`. There is no build system yet, so add any new `.cpp` file to the command by hand.
+On Windows, change the output to `OpenLab.exe`. A prebuilt Windows executable is on the [Releases](https://github.com/C0nfused-Engineer/OpenLab/releases) page. There is no build system yet, so add any new `.cpp` file to the command by hand.
 
 ---
 
